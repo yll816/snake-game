@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <h1>Snake Game</h1>
+    <div class="score-board">
+      <span>Score: <span id="score">0</span></span>
+      <span>High Score: <span id="high-score">0</span></span>
+    </div>
+
+    <div id="settings" class="settings-panel">
+      <div class="setting">
+        <label for="appleCount">Apples:</label>
+        <select id="appleCount">
+          <option value="1">1</option>
+          <option value="2" selected>2</option>
+          <option value="3">3</option>
+          <option value="5">5</option>
+          <option value="10">10</option>
+        </select>
+      </div>
+      <div class="setting">
+        <label for="mapSize">Map Size:</label>
+        <select id="mapSize">
+          <option value="15">Small (15x15)</option>
+          <option value="20" selected>Medium (20x20)</option>
+          <option value="30">Large (30x30)</option>
+          <option value="40">Huge (40x40)</option>
+        </select>
+      </div>
+      <div class="setting">
+        <label for="speed">Speed:</label>
+        <select id="speed">
+          <option value="150">Slow</option>
+          <option value="100" selected>Normal</option>
+          <option value="60">Fast</option>
+          <option value="35">Insane</option>
+        </select>
+      </div>
+    </div>
+
+    <canvas id="gameCanvas" width="400" height="400"></canvas>
+    <div class="controls">
+      <p>Use Arrow Keys or WASD to move</p>
+      <button id="startBtn">Start Game</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
